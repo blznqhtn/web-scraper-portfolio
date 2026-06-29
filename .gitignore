@@ -1,0 +1,23 @@
+# Environments
+.env
+venv/
+env/
+.venv/
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Logs & Databases
+logs/*.log
+database/*.db
+
+# Exports
+exports/
+*.csv
+*.json
+
+# OS files
+.DS_Store
+Thumbs.db
